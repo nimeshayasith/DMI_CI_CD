@@ -1,0 +1,136 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  max-width: 850px;
+  padding: 2rem;
+}
+
+/* Logo */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  transition: transform 0.3s ease;
+}
+.logo:hover {
+  transform: rotate(10deg) scale(1.1);
+}
+
+/* Info card */
+.info-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  margin: 1rem auto;
+  width: fit-content;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.info-card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.info-card strong {
+  color: #00d8ff;
+}
+
+/* Title */
+.title {
+  margin: 1.5rem 0;
+  font-size: 2.2rem;
+  background: linear-gradient(to right, #00d8ff, #61dafb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Counter card */
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-top: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+.counter-btn {
+  background: #00d8ff;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.counter-btn:hover {
+  background: #61dafb;
+  transform: scale(1.05);
+}
+
+/* About Section */
+.about-section {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(255,255,255,0.1), rgba(0,0,0,0.2));
+  box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+  text-align: left;
+}
+
+.about-section h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+  color: #00d8ff;
+}
+
+.about-section p {
+  margin: 0.8rem 0;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.about-section strong {
+  color: #61dafb;
+}
+
+.about-section em {
+  color: #ffd166;
+  font-style: normal;
+}
+
+.highlight {
+  color: #ff8c42;
+  font-weight: bold;
+}
+
+.thanks {
+  margin-top: 1rem;
+  text-align: center;
+  font-style: italic;
+  color: #a3f7bf;
+}
+
+/* Docs link */
+.read-the-docs {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
